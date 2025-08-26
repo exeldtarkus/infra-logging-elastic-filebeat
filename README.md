@@ -134,12 +134,6 @@ services:
 
 ---
 
-## 📜 Lisensi
-
-Proyek ini mengikuti lisensi MIT (opsional—sesuaikan kebutuhan internal Anda).
-
----
-
 ## 🙌 Kontribusi
 
 Issue/PR dipersilakan. Sertakan:
